@@ -1,5 +1,5 @@
 
-const db = require('../config/database');
+const db = require('../config/db');
 
 const obtenerProductos = async () => {
     const resultado = await db.query(`
